@@ -1,0 +1,19 @@
+# Python
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+.ipynb_checkpoints/
+dist/
+build/
+
+# Models / large artifacts (track via LFS if you need them)
+*.pt
+*.onnx
+*.weights
+*.ckpt
+.qodo
